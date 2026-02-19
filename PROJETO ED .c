@@ -230,7 +230,7 @@ void registrar_venda(ListaConcessionaria *c, PilhaHistorico *p) {
 
     if (achou) {
         Venda *nova = (Venda*)malloc(sizeof(Venda));
-        printf("Nota Fiscal: "); scanf("%[^\n]", &nova->nota_fiscal);
+        printf("Nota Fiscal: "); scanf("%[^\n]", nova->nota_fiscal);
         printf("Valor: "); scanf("%f", &nova->valor);
         scanf("%*c");
         printf("Marca: "); scanf(" %[^\n]", nova->marca);
@@ -476,3 +476,4 @@ int main() {
     limpar_tudo(&conc, &fila, &pilha);
     return 0;
 }
+
